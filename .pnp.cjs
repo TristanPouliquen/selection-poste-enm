@@ -5157,7 +5157,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["fs.realpath", "npm:1.0.0"],\
             ["inflight", "npm:1.0.6"],\
             ["inherits", "npm:2.0.4"],\
-            ["minimatch", "npm:5.1.6"],\
+            ["minimatch", "npm:5.1.9"],\
             ["once", "npm:1.4.0"]\
           ],\
           "linkType": "HARD"\
@@ -6727,10 +6727,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           ],\
           "linkType": "HARD"\
         }],\
-        ["npm:5.1.6", {\
-          "packageLocation": "./.yarn/cache/minimatch-npm-5.1.6-1e71429f4c-7564208ef8.zip/node_modules/minimatch/",\
+        ["npm:5.1.9", {\
+          "packageLocation": "./.yarn/cache/minimatch-npm-5.1.9-fc73125478-418438bd77.zip/node_modules/minimatch/",\
           "packageDependencies": [\
-            ["minimatch", "npm:5.1.6"],\
+            ["minimatch", "npm:5.1.9"],\
             ["brace-expansion", "npm:2.0.1"]\
           ],\
           "linkType": "HARD"\
